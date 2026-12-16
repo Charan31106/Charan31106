@@ -33,20 +33,29 @@ I like projects that follow a simple engineering loop: **SENSE → CONNECT → C
 
 ## `03 / TECH ARSENAL` — Tools I work with
 
-**Programming**  
-<img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts" alt="C, C++, Python, JavaScript, TypeScript" />
+**Languages & markup**  
+<img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,html,css" alt="C, C++, Python, JavaScript, TypeScript, HTML, CSS" />
 
 **Embedded & engineering**  
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi" alt="Arduino and Raspberry Pi" />
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,matlab" alt="Arduino, Raspberry Pi and MATLAB" />
 
-**Web & backend**  
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,supabase" alt="React, Next.js, Tailwind CSS and Supabase" />
+**Web, backend & cloud**  
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,supabase,firebase,vercel" alt="React, Next.js, Tailwind CSS, Node.js, Supabase, Firebase and Vercel" />
 
-**Platforms & tools**  
-<img src="https://skillicons.dev/icons?i=git,github,matlab,pycharm" alt="Git, GitHub, MATLAB and PyCharm" />
+**IDEs, version control & workspace**  
+<img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,notion" alt="Git, GitHub, VS Code, PyCharm and Notion" />
 
-Additional tools and platforms: **ESP32 · Databricks · Antigravity**.  
-*This list reflects tools and technologies I've used or explored; it isn't a claim of professional mastery.*
+**AI, hardware, data & design platforms**  
+<p>
+  <img src="https://img.shields.io/badge/Antigravity-06B6D4?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity" />
+  <img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+</p>
+
+*This list reflects tools, apps, and technologies I've used or explored; it isn't a claim of professional mastery.*
 
 ## `04 / PROJECT LAB` — Selected builds
 
