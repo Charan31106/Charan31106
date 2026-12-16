@@ -14,7 +14,16 @@
 
 <img src="assets/identity-card.svg" width="100%" alt="Animated engineering identity card" />
 
-I enjoy working where electronics meets code — sensing the physical world, connecting devices, processing signals, and building practical systems across microcontrollers (Arduino, ESP32), web/software tools, and intelligent automation. Open to learning, collaborating, and shipping meaningful builds.
+I'm **Charan C**, a second-year **B.E. Electronics & Communication Engineering** student at **Vidyavardhaka College of Engineering (VVCE), Mysuru**, expected to graduate in 2029.
+
+I enjoy working where electronics meets code: sensing the physical world, connecting devices, processing information, and building useful systems. My interests span embedded systems, IoT, software development, AI, robotics and automation.
+
+- 🎓 ECE undergraduate at VVCE, Mysuru.
+- 🔌 Exploring microcontrollers, sensors, circuit design, Arduino, ESP32 and IoT.
+- 💻 Building software and web-based tools alongside my electronics learning.
+- 🤖 Interested in robotics, intelligent systems and automation.
+- 🧩 Core Member — Innovators & Visionaries Club (IVC), VVCE.
+- 🤝 Open to learning, collaborating and building meaningful projects.
 
 ## `02 / OPERATING PRINCIPLE` — How I think about engineering
 
