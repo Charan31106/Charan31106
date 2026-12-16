@@ -1,1 +1,139 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230"><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#081521"/><stop offset="1" stop-color="#102f40"/></linearGradient></defs><rect x="1" y="1" width="898" height="228" rx="18" fill="url(#bg)" stroke="#155e75"/><rect x="22" y="22" width="856" height="186" rx="12" fill="none" stroke="#164e63" stroke-dasharray="5 8"/><text x="48" y="59" fill="#22d3ee" font-family="monospace" font-size="15" letter-spacing="3">ENGINEER ID / 2026—2029</text><text x="48" y="105" fill="#f8fafc" font-family="Arial" font-size="31" font-weight="bold">CHARAN C</text><text x="48" y="137" fill="#bae6fd" font-family="Arial" font-size="17">B.E. Electronics &amp; Communication Engineering</text><text x="48" y="166" fill="#94a3b8" font-family="Arial" font-size="15">Vidyavardhaka College of Engineering · Mysuru</text><g transform="translate(700 115)" fill="none" stroke="#22d3ee" stroke-width="2"><circle r="57" opacity=".35"/><circle r="42" stroke-dasharray="5 7"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/></circle><path d="M-28 0h56M0-28v56M-20-20l40 40M20-20l-40 40" opacity=".6"/><circle r="9" fill="#22d3ee"><animate attributeName="r" values="7;11;7" dur="2s" repeatCount="indefinite"/></circle></g><path d="M24 195H876" stroke="#0e7490"/><rect x="24" y="192" width="0" height="5" fill="#22d3ee"><animate attributeName="width" values="0;850;0" dur="7s" repeatCount="indefinite"/></rect></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-label="Charan C — Engineer Identity Card">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06101a"/>
+      <stop offset="55%" stop-color="#0b2234"/>
+      <stop offset="100%" stop-color="#071521"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#22d3ee" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#67e8f9" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#0891b2" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#06101a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.9" fill="#1e4e68" opacity="0.45"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="248" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <!-- Card Base & Blueprint Dot Grid -->
+  <rect x="1" y="1" width="898" height="248" rx="18" fill="url(#bg)" stroke="#155e75" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="248" rx="18" fill="url(#grid)" clip-path="url(#cardClip)"/>
+
+  <!-- Ambient Glow Behind Right Emblem -->
+  <circle cx="740" cy="126" r="115" fill="url(#coreGlow)"/>
+
+  <!-- Subtle PCB Trace Accents -->
+  <g fill="none" stroke="#164e63" stroke-width="1.2" opacity="0.75">
+    <path d="M590 1 V22 L610 42 H675"/>
+    <path d="M590 249 V228 L610 208 H675"/>
+    <circle cx="675" cy="42" r="2.5" fill="#22d3ee" opacity="0.5"/>
+    <circle cx="675" cy="208" r="2.5" fill="#22d3ee" opacity="0.5"/>
+  </g>
+
+  <!-- Corner HUD Brackets -->
+  <g fill="none" stroke="#22d3ee" stroke-width="2" opacity="0.85">
+    <path d="M18 36 V18 H36"/>
+    <path d="M864 18 H882 V36"/>
+    <path d="M18 214 V232 H36"/>
+    <path d="M864 232 H882 V214"/>
+  </g>
+
+  <!-- Top Header Strip -->
+  <g transform="translate(46, 46)">
+    <circle cx="5" cy="-4" r="4" fill="#34d399" filter="url(#glow)">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="18" y="0" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2.5">
+      ENGINEER ID // 2026–2029
+    </text>
+    <rect x="275" y="-15" width="128" height="21" rx="10.5" fill="#0c2d42" stroke="#155e75" stroke-width="1"/>
+    <text x="339" y="-1" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.5">
+      ECE · IVC CORE
+    </text>
+  </g>
+
+  <!-- Vertical Accent Bar + Identity Typography -->
+  <rect x="46" y="68" width="4" height="92" rx="2" fill="#22d3ee" filter="url(#glow)"/>
+  <text x="64" y="102" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="1.5">
+    CHARAN <tspan fill="#22d3ee">C</tspan>
+  </text>
+  <text x="64" y="132" fill="#bae6fd" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="17" font-weight="500">
+    B.E. Electronics &amp; Communication Engineering
+  </text>
+  <text x="64" y="157" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14">
+    Vidyavardhaka College of Engineering (VVCE) · Mysuru
+  </text>
+
+  <!-- Domain Focus Pills -->
+  <g transform="translate(64, 178)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2">
+    <rect x="0" y="0" width="132" height="24" rx="6" fill="#092234" stroke="#164e63"/>
+    <text x="66" y="16" text-anchor="middle" fill="#67e8f9">EMBEDDED &amp; IoT</text>
+
+    <rect x="142" y="0" width="96" height="24" rx="6" fill="#092234" stroke="#164e63"/>
+    <text x="190" y="16" text-anchor="middle" fill="#67e8f9">SOFTWARE</text>
+
+    <rect x="248" y="0" width="128" height="24" rx="6" fill="#092234" stroke="#164e63"/>
+    <text x="312" y="16" text-anchor="middle" fill="#67e8f9">AI &amp; ROBOTICS</text>
+  </g>
+
+  <!-- Right Side: Animated Engineering Core Emblem -->
+  <g transform="translate(740, 124)">
+    <!-- Outer Dashed Compass Ring -->
+    <circle r="72" fill="none" stroke="#155e75" stroke-width="1.5" stroke-dasharray="3 7">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Middle Segmented Arc Ring -->
+    <circle r="56" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="28 16 10 16" opacity="0.7">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Inner Technical Ring -->
+    <circle r="38" fill="#071826" stroke="#0e7490" stroke-width="1.5"/>
+
+    <!-- Cardinal Signal Traces -->
+    <g stroke="#22d3ee" stroke-width="1.6" opacity="0.65">
+      <path d="M-38 0 H-18 M18 0 H38 M0 -38 V-18 M0 18 V38"/>
+      <path d="M-26 -26 L-13 -13 M13 13 L26 26 M26 -26 L13 -13 M-13 13 L-26 26" opacity="0.5"/>
+    </g>
+
+    <!-- Rotating Hex Core -->
+    <polygon points="0,-20 17,-10 17,10 0,20 -17,10 -17,-10" fill="none" stroke="#67e8f9" stroke-width="1.5" opacity="0.85">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/>
+    </polygon>
+
+    <!-- Pulsing Core Node -->
+    <circle r="8" fill="#22d3ee" filter="url(#glow)">
+      <animate attributeName="r" values="6;9.5;6" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.85;1;0.85" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Orbiting Signal Satellite -->
+    <g>
+      <circle cx="56" cy="0" r="3.5" fill="#67e8f9" filter="url(#glow)"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- Bottom Signal Telemetry Track -->
+  <path d="M36 226 H864" stroke="#0e3a4d" stroke-width="2" stroke-linecap="round"/>
+  <rect x="36" y="224" width="180" height="4" rx="2" fill="url(#accentLine)" filter="url(#glow)">
+    <animate attributeName="x" values="36;684;36" dur="5.5s" repeatCount="indefinite"/>
+  </rect>
+</svg>
