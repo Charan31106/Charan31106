@@ -74,7 +74,6 @@ I like projects that follow a simple engineering loop: **SENSE → CONNECT → C
 **AI, hardware, data & design platforms**  
 <p>
   <a href="https://antigravity.google/" title="Antigravity — Agentic AI IDE"><img src="https://img.shields.io/badge/Antigravity-06B6D4?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity" title="Antigravity" /></a>
-  <a href="https://gemini.google.com/" title="Google Gemini"><img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" title="Google Gemini" /></a>
   <a href="https://www.espressif.com/en/products/socs/esp32" title="ESP32 — Wi-Fi & BLE Microcontroller"><img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" title="ESP32" /></a>
   <a href="https://www.databricks.com/" title="Databricks — Data & AI Platform"><img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks" title="Databricks" /></a>
   <a href="https://www.canva.com/" title="Canva — Design & Graphics"><img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" title="Canva" /></a>
