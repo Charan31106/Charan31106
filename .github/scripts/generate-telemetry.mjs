@@ -4,6 +4,7 @@ import path from "node:path";
 const USERNAME = process.env.GITHUB_USERNAME || "Charan31106";
 const TOKEN = process.env.GITHUB_TOKEN || "";
 const OUT_DIR = process.env.OUT_DIR || "dist";
+const INCLUDE_PRIVATE = process.env.INCLUDE_PRIVATE === "true";
 
 async function graphql(query, variables = {}) {
   const res = await fetch("https://api.github.com/graphql", {
@@ -185,7 +186,7 @@ function renderStatsSvg(stats, syncedLabel) {
     <text x="22" y="129">☉ Total Issues:</text>
     <text x="258" y="129" text-anchor="end" fill="#e2e8f0" font-weight="600">${stats.issues}</text>
 
-    <text x="22" y="153">◫ Public Repositories:</text>
+    <text x="22" y="153">◫ ${INCLUDE_PRIVATE ? "Total Repositories:" : "Public Repositories:"}</text>
     <text x="258" y="153" text-anchor="end" fill="#e2e8f0" font-weight="600">${stats.repos}</text>
   </g>
 
@@ -341,6 +342,7 @@ async function main() {
           totalCommitContributions
           totalPullRequestContributions
           totalIssueContributions
+          ${INCLUDE_PRIVATE ? "restrictedContributionsCount" : ""}
         }
       }
     }`,
@@ -384,11 +386,11 @@ async function main() {
   }
 
   let stars = 0;
-  let publicRepos = 0;
+  let countedRepos = 0;
   const langTotals = new Map();
   for (const repo of user.repositories.nodes) {
-    if (repo.isPrivate) continue;
-    publicRepos += 1;
+    if (!INCLUDE_PRIVATE && repo.isPrivate) continue;
+    countedRepos += 1;
     stars += repo.stargazerCount;
     for (const edge of repo.languages.edges) {
       const prev = langTotals.get(edge.node.name) || { name: edge.node.name, color: edge.node.color || "#22d3ee", size: 0 };
@@ -407,10 +409,10 @@ async function main() {
   const stats = {
     name: user.name || USERNAME,
     stars,
-    commits: cc.totalCommitContributions,
+    commits: cc.totalCommitContributions + (cc.restrictedContributionsCount || 0),
     prs: cc.totalPullRequestContributions,
     issues: cc.totalIssueContributions,
-    repos: publicRepos || user.repositories.totalCount,
+    repos: INCLUDE_PRIVATE ? (user.repositories.totalCount || countedRepos) : (countedRepos || user.repositories.totalCount),
   };
 
   const streak = computeStreaks(dayMap, todayIso);
