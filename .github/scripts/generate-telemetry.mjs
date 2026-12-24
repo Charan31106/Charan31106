@@ -321,9 +321,10 @@ async function main() {
       user(login: $login) {
         name
         createdAt
-        repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
+        repositories(first: 100, ownerAffiliations: OWNER, isFork: false) {
           totalCount
           nodes {
+            isPrivate
             stargazerCount
             languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
               edges {
@@ -340,7 +341,6 @@ async function main() {
           totalCommitContributions
           totalPullRequestContributions
           totalIssueContributions
-          restrictedContributionsCount
         }
       }
     }`,
@@ -351,7 +351,7 @@ async function main() {
   if (!user) throw new Error(`User ${USERNAME} not found`);
 
   const todayIso = getTodayIST();
-  const startYear = new Date(user.createdAt).getUTCFullYear();
+  const startYear = Math.min(2025, new Date(user.createdAt).getUTCFullYear());
   const currentYear = new Date().getUTCFullYear();
   const dayMap = {};
 
@@ -384,8 +384,11 @@ async function main() {
   }
 
   let stars = 0;
+  let publicRepos = 0;
   const langTotals = new Map();
   for (const repo of user.repositories.nodes) {
+    if (repo.isPrivate) continue;
+    publicRepos += 1;
     stars += repo.stargazerCount;
     for (const edge of repo.languages.edges) {
       const prev = langTotals.get(edge.node.name) || { name: edge.node.name, color: edge.node.color || "#22d3ee", size: 0 };
@@ -404,10 +407,10 @@ async function main() {
   const stats = {
     name: user.name || USERNAME,
     stars,
-    commits: cc.totalCommitContributions + cc.restrictedContributionsCount,
+    commits: cc.totalCommitContributions,
     prs: cc.totalPullRequestContributions,
     issues: cc.totalIssueContributions,
-    repos: user.repositories.totalCount,
+    repos: publicRepos || user.repositories.totalCount,
   };
 
   const streak = computeStreaks(dayMap, todayIso);
