@@ -100,10 +100,10 @@ I like projects that follow a simple engineering loop: **SENSE → CONNECT → C
 ## `06 / GITHUB TELEMETRY`
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Charan31106&show_icons=true&theme=transparent&hide_border=true&title_color=22D3EE&icon_color=22D3EE&text_color=94A3B8" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Charan31106&layout=compact&theme=transparent&hide_border=true&title_color=22D3EE&text_color=94A3B8" height="165" alt="Most used languages" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=Charan31106&theme=transparent&hide_border=true&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" width="70%" alt="GitHub contribution streak" />
+  <img src="https://raw.githubusercontent.com/Charan31106/Charan31106/output/telemetry-stats.svg" width="49%" alt="GitHub statistics" />
+  <img src="https://raw.githubusercontent.com/Charan31106/Charan31106/output/telemetry-langs.svg" width="49%" alt="Most used languages" />
+  <br/><br/>
+  <img src="https://raw.githubusercontent.com/Charan31106/Charan31106/output/telemetry-streak.svg" width="75%" alt="GitHub contribution streak" />
   <br/><br/>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Charan31106/Charan31106/output/github-contribution-grid-snake-dark.svg" />
